@@ -1,0 +1,38 @@
+//-----------------------------------  Interfaces  -------------------------------//
+
+//--it is a interface we use this to specify the obj structure obj should follow this structure--//
+
+// interface User {
+//     name: string,          //--here we define the parameter (obj) structure--//
+//     email: string,
+//     password: string,
+//     gender?: string            //?--we use question marks for options that is optional like gender we can declare it in the obj down or not
+
+// }
+
+//--function specifying the parameter as obj and that parameter should follow (User) structure--//
+//--specified in the interface as name, email, password and gender?--//
+
+// function abcd(obj: User) {
+
+// }
+
+//--here we are calling the function--//
+// abcd({name: "Ali", email: "Ali64@gmail.com", password: "Ali123"})
+
+//-------------------------------------  Interface Extending  -----------------------------//
+
+interface User {
+  name: string;
+  email: string;
+  password: string;
+}
+
+interface Admin extends User {
+  admin: boolean;
+}
+
+function abcd(obj: Admin) {
+  //-- we have passed the Admin instead of User because the Admin
+  //--inherits values from parent that is User
+}
