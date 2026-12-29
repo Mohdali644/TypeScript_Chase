@@ -22,17 +22,30 @@
 
 //-------------------------------------  Interface Extending  -----------------------------//
 
-interface User {
-  name: string;
-  email: string;
-  password: string;
-}
+// interface User {
+//   name: string;
+//   email: string;
+//   password: string;
+// }
 
-interface Admin extends User {
-  admin: boolean;
-}
+// interface Admin extends User {
+//   admin: boolean;
+// }
 
-function abcd(obj: Admin) {
+// function abcd(obj: Admin) {
+
   //-- we have passed the Admin instead of User because the Admin
   //--inherits values from parent that is User
+//}
+
+//------------------------------------  Type Aliases  -------------------------------//
+
+type arg = string | null;  //--we specify type name here we can name anything for the type name
+                           // the one we gave (arg) like & that type we can use it in our function 
+                           //--parameter where obj is--//
+
+function abcd(obj: arg) {
+
 }
+
+abcd("harsh")
