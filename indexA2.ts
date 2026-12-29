@@ -40,12 +40,26 @@
 
 //------------------------------------  Type Aliases  -------------------------------//
 
-type arg = string | null;  //--we specify type name here we can name anything for the type name
-                           // the one we gave (arg) like & that type we can use it in our function 
-                           //--parameter where obj is--//
+// type arg = string | null;  //--we specify type name here we can name anything for the type name
+//                            //--the one we gave (arg) like & that type we can use it in our function 
+//                            //--parameter where obj is--//
 
-function abcd(obj: arg) {
+// function abcd(obj: arg) {
 
+// }
+
+// abcd("harsh")
+
+//--------------------------------------------------------------------------------------//
+//--classes and objects--//
+
+class Device {
+  name = "samsung";
+  category = "mobiles";
+  model = "S27 ultra"
 }
 
-abcd("harsh")
+let d1 = new Device();
+let d2 = new Device();
+
+
