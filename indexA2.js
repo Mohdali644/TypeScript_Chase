@@ -43,4 +43,3 @@ class Device {
 }
 let d1 = new Device();
 let d2 = new Device();
-//# sourceMappingURL=indexA2.js.map

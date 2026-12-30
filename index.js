@@ -26,4 +26,3 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // a = 12;
 // a = "ali"
 //---------------------------------------------------------------------------//
-//# sourceMappingURL=index.js.map
