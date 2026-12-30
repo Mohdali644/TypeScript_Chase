@@ -1,6 +1,5 @@
 "use strict";
 //-----------------------------------  Interfaces  -------------------------------//
-Object.defineProperty(exports, "__esModule", { value: true });
 //--it is a interface we use this to specify the obj structure obj should follow this structure--//
 // interface User {
 //     name: string,          //--here we define the parameter (obj) structure--//
